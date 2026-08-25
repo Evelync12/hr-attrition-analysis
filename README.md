@@ -36,21 +36,21 @@ Starting from basic headcount and attrition-rate breakdowns, the analysis progre
 
 ## Repository Structure
 ```
-├── README.md
-├── queries/
+├── SQL Queries/
 │   ├── 1_headcount_by_department.sql
 │   ├── 2_attrition_rate_by_department.sql
 │   ├── 3_overtime_attrition_rate.sql
 │   ├── 4_attrition_running_total_by_tenure.sql
 │   ├── 5_job_satisfaction_vs_attrition.sql
 │   └── 6_multi_factor_attrition_risk_by_team.sql
-└── screenshots/
+└── SQL Screenshots/
 │   ├── Screenshot1_headcount_by_department.png
 │   ├── Screenshot2_attrition_rate_by_department.png
 │   ├── Screenshot3_overtime_attrition_rate.png
 │   ├── Screenshot4_attrition_running_total_by_tenure
 │   ├── Screenshot5_job_satisfaction_vs_attrition.png
 │   └── Screenshot6_multi_factor_attrition_risk_by_team.png
+├── README.md
 ```
 
 ## Skills Demonstrated
